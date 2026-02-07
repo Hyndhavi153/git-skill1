@@ -1,2 +1,6 @@
-Hello Git
-Feature update added
+
+<<<<<<< HEAD
+Main content
+=======
+Branch content
+>>>>>>> bug-fix
